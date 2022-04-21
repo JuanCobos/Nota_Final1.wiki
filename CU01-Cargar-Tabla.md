@@ -29,12 +29,15 @@
 | 1. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 1.2. Mensaje en pantalla "Alguno de los datos esta vacio"|
 |  | 1.3. Volver a la pantalla de cargar tabla|
-| 2. la nota 1 es menor que 0 o mayor que 5 | 3.1. Almaceno incorrectamente  |
+| 2. la nota 1 es menor que 0 o mayor que 5 | 2.1. Almaceno incorrectamente  |
 |  | 2.2. Mensaje en pantalla "Nota 1 no valida"|
 |  | 2.3. Volver a la pantalla de cargar tabla|
-| 2. la nota 1 es menor que 0 o mayor que 5 | 3.1. Almaceno incorrectamente  |
-|  | 2.2. Mensaje en pantalla "Nota 1 no valida"|
-|  | 2.3. Volver a la pantalla de cargar tabla|
-| 2. la nota 1 es menor que 0 o mayor que 5 | 3.1. Almaceno incorrectamente  |
-|  | 2.2. Mensaje en pantalla "Nota 1 no valida"|
-|  | 2.3. Volver a la pantalla de cargar tabla|
+| 3. la nota 2 es menor que 0 o mayor que 5 | 3.1. Almaceno incorrectamente  |
+|  | 3.2. Mensaje en pantalla "Nota 2 no valida"|
+|  | 3.3. Volver a la pantalla de cargar tabla|
+| 4. la nota 3 es menor que 0 o mayor que 5 | 4.1. Almaceno incorrectamente  |
+|  | 4.2. Mensaje en pantalla "Nota 3 no valida"|
+|  | 4.3. Volver a la pantalla de cargar tabla|
+| 5. la nota 4 es menor que 0 o mayor que 5 | 5.1. Almaceno incorrectamente  |
+|  |m5.2. Mensaje en pantalla "Nota 4 no valida"|
+|  | 5.3. Volver a la pantalla de cargar tabla|
