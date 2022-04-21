@@ -1,30 +1,40 @@
-### Generar una nota final.
+### Cargar Tabla con notas.
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Nombre | Generar Nota Final |
-| Descripción | Generar una nota final con 4 notas (primera: 25%, la segunda: 35%,la tercera: 15% y la cuarta: 25%)  y los datos del estudiante (código y nombre). |
-| Datos entrada| Código del estudiante, nombre del estudiante y las 4 notas (Obligatorio). |
-| Datos salida| Nota final![](assets/Nota_Final.png) |
+| Descripción | Generar una tabla que muestre los datos del estudiante (código y nombre),las 4 notas (primera: 25%, la segunda: 35%,la tercera: 15% y la cuarta: 25%) y la nota final. Los datos registrados en la tabla deben quedar guardados y si la aplicación vuelve a ser ejecutada, debe mostrar los datos de los registros anteriores |
+| Datos entrada| Código del estudiante (Obligatorio), nombre del estudiante (Obligatorio) y las 4 notas (Obligatorio). |
+| Datos salida| Código del estudiante, nombre del estudiante, las 4 notas y la nota final |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![Nota_Final](https://user-images.githubusercontent.com/99378761/160440357-ede4024c-191f-4c0a-bcd6-8018c291cdf6.png)
-| Autor | Cobos - 29/03/2022 |
+| Mockup| ![Listado de casos de uso 2](https://user-images.githubusercontent.com/99378761/164370403-ab7e7325-96f9-4e2c-9eba-ed5904269f48.png)
+| Autor | Cobos - 20/04/2022 |
 
 ## Flujo
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Generar nota"| 3. Validar que los datos no estén vacíos  |
-| | 4. Generar el mensaje de la nota final. |
+| 2. Hacer click sobre botón "Generar"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar que las notas sean mayor que 0 y menor que 5. |
+| | 5. Pintar los datos de salida en la tabla. |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de generar nota final|
+| 1. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 1.2. Mensaje en pantalla "Alguno de los datos esta vacio"|
+|  | 1.3. Volver a la pantalla de cargar tabla|
+| 2. la nota 1 es menor que 0 o mayor que 5 | 3.1. Almaceno incorrectamente  |
+|  | 2.2. Mensaje en pantalla "Nota 1 no valida"|
+|  | 2.3. Volver a la pantalla de cargar tabla|
+| 2. la nota 1 es menor que 0 o mayor que 5 | 3.1. Almaceno incorrectamente  |
+|  | 2.2. Mensaje en pantalla "Nota 1 no valida"|
+|  | 2.3. Volver a la pantalla de cargar tabla|
+| 2. la nota 1 es menor que 0 o mayor que 5 | 3.1. Almaceno incorrectamente  |
+|  | 2.2. Mensaje en pantalla "Nota 1 no valida"|
+|  | 2.3. Volver a la pantalla de cargar tabla|
