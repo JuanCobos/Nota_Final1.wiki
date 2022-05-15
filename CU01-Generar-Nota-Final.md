@@ -18,8 +18,11 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Generar nota"| 3. Validar que los datos no estén vacíos  |
-| | 4. Generar el mensaje de la nota final. |
+| 2. Hacer click sobre botón "Generar nota"| 3. Validar que los datos no estén vacíos  | 
+| | 4. Validar que las notas 1 esté en el rango   |
+| | 4. Validar que las notas 1 esté en el rango   |
+| | 4. Validar que las notas 1 esté en el rango   |
+| | 5. Generar la nota final. |
 
 ## Excepciones
 
