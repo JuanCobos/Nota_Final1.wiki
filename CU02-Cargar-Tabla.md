@@ -5,7 +5,7 @@
 | -----| ---- |
 | Nombre |  Cargar Tabla |
 | Descripción | Al generar la nota del estudainte cargar los datos en una tabla con los datos del estudiante, las 4 notas ingresadas y la nota final calculada. |
-| Datos entrada| Código del estudiante, nombre del estudiante y las 4 notas (Obligatorio). |
+| Datos entrada| Código del estudiante  (Obligatorio), nombre del estudiante  (Obligatorio) y las 4 notas (Obligatorio). |
 | Datos salida| Nota final![](assets/Nota_Final.png) |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
