@@ -4,14 +4,14 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Generar Nota Final |
-| Descripción | Generar una nota final con 4 notas (primera: 25%, la segunda: 35%,la tercera: 15% y la cuarta: 25%)  y los datos del estudiante (código y nombre). |
-| Datos entrada| Código del estudiante  (Obligatorio), nombre del estudiante (Obligatorio) y las 4 notas (Obligatorio). |
+| Descripción | Generar una nota final con 4 notas (primera: 25%, la segunda: 35%,la tercera: 15% y la cuarta: 25%),la materia  y los datos del estudiante (código y nombre). |
+| Datos entrada| Código del estudiante  (Obligatorio), nombre del estudiante (Obligatorio),Materia (Obligatorio) y las 4 notas (Obligatorio). |
 | Datos salida| Nota final![](assets/Nota_Final.png) |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![Nota_Final](https://user-images.githubusercontent.com/99378761/160440357-ede4024c-191f-4c0a-bcd6-8018c291cdf6.png)
+| Mockup| ![Poo Project](https://user-images.githubusercontent.com/99378761/169224240-b65480f8-31ab-4300-9b8b-32013506a4f2.png)|
 | Autor | Cobos - 29/03/2022 |
 
 ## Flujo
