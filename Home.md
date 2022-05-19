@@ -8,4 +8,4 @@ La aplicación es versión Stand-alone.
 |------|-----|
 | JDK |1.8 o superior|
 | JUnit4||
-| GestorArchivos||
+| GestorArchivos|2|
