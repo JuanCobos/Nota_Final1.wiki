@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Nombre |Registro de varios estudiantes. |
+| Nombre |Registrar varios estudiantes. |
 | Descripción | Cuando se ingrese el codigo de un estudiante ya registrado, deben aparecer en la tabla los datos ya ingresados del estudiante . |
 | Datos entrada|  Código del estudiante(Obligatorio). |
 | Datos salida| Tabla con los datos|
