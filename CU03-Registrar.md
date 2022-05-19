@@ -1,4 +1,4 @@
-### Registro de varios estudiantes.
+### Registrar varios estudiantes.
 ## Identificación
 
 | Campo| Información|
