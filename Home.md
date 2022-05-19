@@ -7,5 +7,5 @@ La aplicación es versión Stand-alone.
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| JUnit|4|
+| JUnit4||
 | GestorArchivos||
