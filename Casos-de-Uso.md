@@ -4,4 +4,4 @@
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-Generar-Nota-Final) | Generar nota final.   | Alta | 
 | [CU02](CU02-Cargar-Tabla) | Cargar Tabla.   | Alta | 
-| [CU03](CU03-Registro) | Registro de varios estudiantes.   | Alta | 
+| [CU03](CU03-Registro) | Registrar varios estudiantes.   | Alta | 
