@@ -4,8 +4,8 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre |  Cargar Tabla |
-| Descripción | Al generar la nota del estudainte cargar los datos en una tabla con los datos del estudiante, las 4 notas ingresadas y la nota final calculada. |
-| Datos entrada| Código del estudiante  (Obligatorio), nombre del estudiante  (Obligatorio) y las 4 notas (Obligatorio). |
+| Descripción | Al generar la nota final del estudiante cargar los datos en una tabla con los datos del estudiante,la materia, las 4 notas ingresadas y la nota final calculada. |
+| Datos entrada| Código del estudiante  (Obligatorio), nombre del estudiante  (Obligatorio),la materia(Obligatorio) y las 4 notas (Obligatorio). |
 | Datos salida| Tabla con datos |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
